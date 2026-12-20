@@ -10,6 +10,7 @@ resource "aws_ecr_repository" "app" {
   }
 }
 
+
 resource "aws_ecr_lifecycle_policy" "app" {
   for_each   = aws_ecr_repository.app
   repository = each.value.name
